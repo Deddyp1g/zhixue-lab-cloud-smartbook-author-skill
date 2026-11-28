@@ -1,9 +1,9 @@
 ---
 name: smartbook-author
-description: Create or adapt an interactive HTML smartbook for an existing textbook, package it, optionally validate it on temporary Huawei Cloud infrastructure, and upload it to the specified book when requested.
+description: Create or adapt an interactive HTML smartbook for an existing Zhixue Lab Cloud textbook, package it, optionally validate it on temporary Huawei Cloud infrastructure, and upload it to the specified book when requested.
 ---
 
-# Smartbook author
+# Zhixue Lab Cloud Smartbook Author
 
 Create an interactive presentation of the same textbook, not a new textbook or a short summary. Preserve the source's chapter structure and substantive content, distinguish author additions from the source, and surface uncertain content for author review. Do not invent facts or claim permission to reuse source material. Follow the author's language and creative direction.
 

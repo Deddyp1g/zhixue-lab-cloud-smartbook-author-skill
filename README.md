@@ -1,6 +1,6 @@
-# Smartbook Author Skill
+# 智学实验云智慧书制作技能
 
-面向智慧教材作者及其 AI 编程助手的智慧书制作技能。智慧书是**同一本教材的交互式 HTML 表现形式**：作者在现有教材下上传包含完整章节的智慧书，与 PDF 电子书并行管理。
+Zhixue Lab Cloud Smartbook Author Skill 面向智学实验云的教材作者及其 AI 编程助手。智慧书是**同一本教材的交互式 HTML 表现形式**。作者在现有教材下上传包含完整章节的智慧书，与 PDF 电子书并行管理。
 
 技能引导助手核对教材章节、设计交互与动画、进行浏览器验收，并将 `index.html` 及本地资源打包为 ZIP。仓库包含 Python 3 标准库打包和静态检查工具；平台执行确定性的格式与安全检查后，由管理员人工审核，发布状态以平台实际结果为准。
 
@@ -9,7 +9,7 @@
 先取得本仓库，例如：
 
 ```bash
-git clone https://github.com/Deddyp1g/smartbook-author-skill.git
+git clone https://github.com/Deddyp1g/zhixue-lab-cloud-smartbook-author-skill.git
 ```
 
 然后将 `skills/smartbook-author` **整个目录**复制到所用工具的技能目录。以下路径是相对于项目根目录的项目级安装；个人安装可使用对应的用户目录。使用文件管理器复制也可以。
@@ -25,14 +25,14 @@ git clone https://github.com/Deddyp1g/smartbook-author-skill.git
 
 ```bash
 mkdir -p .agents/skills
-cp -R /path/to/smartbook-author-skill/skills/smartbook-author .agents/skills/
+cp -R /path/to/zhixue-lab-cloud-smartbook-author-skill/skills/smartbook-author .agents/skills/
 ```
 
 Windows PowerShell（首次安装，目标技能目录尚不存在时）：
 
 ```powershell
 New-Item -ItemType Directory -Force .agents/skills | Out-Null
-Copy-Item -Recurse 'C:\path\to\smartbook-author-skill\skills\smartbook-author' '.agents\skills\smartbook-author'
+Copy-Item -Recurse 'C:\path\to\zhixue-lab-cloud-smartbook-author-skill\skills\smartbook-author' '.agents\skills\smartbook-author'
 ```
 
 Claude Code 请将以上目标目录中的 `.agents` 换成 `.claude`。DSH 可使用 `.agents` 或 `.dsh`；技能目录应直接包含 `SKILL.md`，不要多嵌套一级。更新已安装的技能前，请检查并备份其中的本地修改，然后替换原有技能目录，避免复制出嵌套目录。安装后新开会话，检查工具的技能列表，并要求助手使用 `smartbook-author`；不同版本的发现行为可能不同。
@@ -41,7 +41,7 @@ Claude Code 请将以上目标目录中的 `.agents` 换成 `.claude`。DSH 可�
 
 ## 使用
 
-向助手提供教材 PDF 或作者拥有权利的原始内容、目标读者、期望交互以及智慧教材平台的当前上传要求。例如：
+向助手提供教材 PDF 或作者拥有权利的原始内容、目标读者、期望交互以及智学实验云的当前上传要求。例如：
 
 > 使用 smartbook-author，为这本教材制作覆盖全部章节的智慧书。保留原书结构，设计交互实验与动画，完成桌面和手机浏览器检查，并输出可上传的 ZIP。
 

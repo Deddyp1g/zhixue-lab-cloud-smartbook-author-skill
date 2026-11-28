@@ -1,4 +1,4 @@
-# Smartbook Author instructions for CodeArts Snap
+# Zhixue Lab Cloud Smartbook Author for CodeArts Snap
 
 When asked to create or adapt an interactive smartbook for an existing textbook, read `.agents/skills/smartbook-author/SKILL.md` in this workspace and follow it. First copy the complete `skills/smartbook-author` directory from the skill repository to `.agents/skills/smartbook-author` if it is not already present. The skill's supporting references and scripts are relative to the installed skill directory.
 
